@@ -74,6 +74,13 @@ def test_delhi_is_left_out():
     assert inside[:8].all() and not inside[12:].any()
 
 
+def test_the_border_does_not_depend_on_the_order_of_the_blocks(city):
+    """On a grid many blocks are equally near, and picking only some of them gave different answers on different computers."""
+    keys = ("gx", "gy", "gurugram", "delhi")
+    mix = np.random.default_rng(7).permutation(len(city.blocks["gx"]))
+    assert (in_gurugram({k: city.blocks[k][mix] for k in keys}) == in_gurugram(city.blocks)[mix]).all()
+
+
 @pytest.mark.parametrize(
     ("part", "key", "value"),
     [("food", "served_at", 90), ("food", "cooling", 0), ("scooter", "trunk", 0), ("demand", "homes", 0.9), ("sites", "days", 5), ("food", "after_ride", 30)],

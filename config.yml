@@ -1,0 +1,38 @@
+# Everything here is an assumption that a week of field work can replace with a measured number.
+
+food:
+  packed_at: 85 # degrees C when the box is closed
+  served_at: 60 # degrees C, the coolest that still counts as hot
+  outside: 30 # degrees C
+  cooling: 0.03 # share of the difference to the outside lost each minute; measure it with a thermometer and the real box
+  before_ride: 3 # minutes between packing and leaving
+  after_ride: 4 # minutes for the gate, the lift and the door
+
+scooter: # km/h on each kind of road, stops included
+  trunk: 38
+  primary: 30
+  secondary: 26
+  tertiary: 22
+  unclassified: 18
+  residential: 16
+  living_street: 12
+  service: 12
+  unknown: 12
+
+demand:
+  homes: 0.7 # weight of home floor space
+  offices: 0.3 # weight of office places
+  low_floors: 3 # median of the 205 ordinary buildings whose floors are mapped
+  tower_floors: 6 # median of the 156 apartment blocks and tall buildings whose floors are mapped
+
+sites:
+  shops: 8 # a block needs this many shops to count as a market
+  apart: 900 # metres between two sites on the shortlist
+  shortlist: 12
+  days: 3 # visiting days for the shortlist
+  kitchens: 5 # size of the largest network to plan
+
+stress: # every combination is tried
+  speed: [0.8, 1.0, 1.2]
+  tower_floors: [3, 6, 12] # a quarter, half and three quarters of those 156 are below these
+  homes: [0.5, 0.7, 0.9]

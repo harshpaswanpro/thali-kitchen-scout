@@ -1,0 +1,13 @@
+rank,sector,road,lat,lon,homes,offices,score,steady,shops,food,agencies,day,stop
+1,,Gurudwara Road,28.45782,77.02768,0.3332,0.4335,0.3632,27,38,81,51,2,3
+2,,Civil Line Road,28.44527,77.03289,0.317,0.4456,0.3556,27,9,7,32,3,1
+3,Sector 31,Shaheed Major Vikas Yadav Marg,28.4523,77.0426,0.2971,0.4657,0.3477,27,8,36,57,2,4
+4,,Uniworld Gardens Road,28.42874,77.03676,0.3078,0.4196,0.3414,27,17,40,91,3,2
+5,Sector 7,Old Railway Road,28.46575,77.0214,0.3048,0.3579,0.3208,24,22,80,20,2,1
+6,,Gurgaon Rewari Narnaul Singhana Road,28.45697,77.01592,0.3025,0.3609,0.32,27,20,22,15,2,2
+7,Sector 38,Chowdhury Baktawar Singh Road,28.43562,77.048,0.2701,0.4351,0.3196,27,8,14,30,3,3
+8,Sector 14,Mehrauli-Gurgaon Road,28.46574,77.03932,0.2804,0.3881,0.3127,27,9,34,17,1,3
+9,,Old Railway Road,28.47367,77.01775,0.2919,0.3036,0.2954,18,40,42,25,1,4
+10,Sector 44,Netaji Subhash Chandra Bose Road,28.45796,77.07135,0.2423,0.3937,0.2877,14,10,63,18,3,4
+11,Sector 14,Old Delhi Gurgaon Road,28.48156,77.04949,0.2435,0.3881,0.2869,15,17,13,7,1,1
+12,Sector 17,Mehrauli-Gurgaon Road,28.47493,77.05983,0.2192,0.4189,0.2791,16,16,26,22,1,2

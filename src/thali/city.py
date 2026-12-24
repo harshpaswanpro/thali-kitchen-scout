@@ -147,6 +147,6 @@ def in_gurugram(blocks: dict[str, np.ndarray]) -> np.ndarray:
     out = np.zeros(len(gx), dtype=bool)
     for i in range(len(gx)):
         d = (gx[told] - gx[i]) ** 2 + (gy[told] - gy[i]) ** 2
-        near = np.argpartition(d, 8)[:8]
+        near = d <= np.partition(d, 7)[7]  # every block as near as the eighth: picking among ties would differ between computers
         out[i] = np.sign(lead[near]).sum() > 0
     return out

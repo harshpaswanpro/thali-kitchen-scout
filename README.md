@@ -1,5 +1,7 @@
 # Thali Kitchen Scout
 
+> **Where should the next delivery kitchen open?** Five kitchens chosen by reach serve 84% of demand hot. Five in the busiest markets serve 62%.
+
 Where should a food delivery kitchen open in Gurugram, so that the most homes and offices get their meal hot?
 
 **[Open the 3D city](https://harshpaswanpro.github.io/thali-kitchen-scout/)**: Gurugram is served on a banana leaf. Click to open a kitchen, watch riders spread along real roads while the food cools, and try to beat the planner with five kitchens.
@@ -91,3 +93,5 @@ Or `docker build -t thali . && docker run thali`. Tests run on every push with P
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), with buildings from Microsoft and Google and places from the Overture Maps Foundation. Code under the MIT licence, data under the ODbL.
 
 Built by Harsh Paswan with AI assistance, as an independent project. It is not connected with any food company.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
